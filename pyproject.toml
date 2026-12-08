@@ -16,7 +16,7 @@ authors = [
 dependencies = [
     "beautifulsoup4==4.15.0",
     "chardet==7.7.0",
-    "lxml==6.2.0",
+    "lxml==6.2.1",
     "markdown==3.11.4",
     "matplotlib==3.11.2",
     "morph-kgc==2.10.0",
